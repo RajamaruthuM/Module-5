@@ -74,8 +74,8 @@ pat = Patient(
     input("Disease: "),
 )
 
-print("Employee ->", emp.getEmployeeDetails())
-print("Patient ->", pat.getPatientDetails())
+print("Employee -", emp.getEmployeeDetails())
+print("Patient -", pat.getPatientDetails())
 ```
 ## Sample Output
 
